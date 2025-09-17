@@ -16,10 +16,10 @@ function TaskForm() {
           </div>
           <div className="task_form_bottom_line">
             <div>
-              <Tag />
-              <Tag />
-              <Tag />
-              <Tag />
+              <Tag tagName="HTML" />
+              <Tag tagName="CSS" />
+              <Tag tagName="JS" />
+              <Tag tagName="React" />
             </div>
             <div>
               <select className="task_status">

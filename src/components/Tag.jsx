@@ -1,8 +1,8 @@
 import React from "react";
 import "./Tag.css";
 
-function Tag() {
-  return <button className="tag">HTML</button>;
+function Tag(props) {
+  return <button className="tag">{props.tagName}</button>;
 }
 
 export default Tag;
