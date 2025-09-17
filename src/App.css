@@ -1,0 +1,39 @@
+.app {
+  display: grid;
+  grid-template-rows: 150px auto;
+}
+.app_main {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px 8%;
+  margin-top: 50px;
+}
+.task_column {
+  width: 33.3%;
+  background-color: tomato;
+  margin: 20px;
+}
+.task_input::placeholder {
+  color: #686868;
+}
+.task_status {
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid #999;
+  border-radius: 5px;
+  width: 120px;
+  height: 40px;
+  padding: 0 5px;
+}
+.task_submit {
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #6457f9;
+  color: #fff;
+  border-radius: 5px;
+  height: 40px;
+  padding: 3px 13px;
+  margin-left: 10px;
+  cursor: pointer;
+  border: none;
+}
